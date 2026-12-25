@@ -3,7 +3,7 @@
 export const portfolioConfig = {
   brand: {
     initials: 'HE',
-    portrait: '/hasan-portrait.jpeg',
+    portrait: '/hasan-portrait.jpg',
     portraitAlt: {
       ar: 'حسن إدريس، مطور واجهات ومصمم تجارب مستخدم',
       en: 'Hasan Edres, frontend engineer and UI/UX designer',
