@@ -15,7 +15,7 @@ export const portfolioData = {
     hero: {
       badge: 'متاح لمشاريع عالمية مختارة',
       greeting: 'مرحباً، أنا',
-      name: 'جعفر غدير ادريس',
+      name: 'حسن إدريس',
       title: 'مطور واجهات ومصمم تجارب مستخدم',
       subtitle:
         'أصمّم وأبني منتجات رقمية فائقة الدقة تجمع بين الفخامة البصرية، سرعة الأداء، وهندسة واجهات متينة تليق بالعلامات الطموحة.',
@@ -31,7 +31,7 @@ export const portfolioData = {
     about: {
       eyebrow: 'النبذة والخبرات',
       title: 'أحوّل الرؤى الطموحة إلى واجهات لا تُنسى',
-      lead: 'أنا جعفر غدير ادريس، مهندس واجهات أمامية ومصمم تجارب مستخدم أعمل مع الشركات والروّاد لبناء منصات رقمية تتسم بالوضوح، الأناقة، والأداء الفائق.',
+      lead: 'أنا حسن إدريس، مهندس واجهات أمامية ومصمم تجارب مستخدم أعمل مع الشركات والروّاد لبناء منصات رقمية تتسم بالوضوح، الأناقة، والأداء الفائق.',
       bioCard: {
         title: 'فلسفة التصميم والهندسة',
         body: 'لا أكتفي بجمال الواجهة، بل أبني أنظمة تصميم قابلة للتوسع، حركات ناعمة مدروسة، وتجارب متجاوبة تمنح علامتك حضوراً عالمياً واثقاً على كل شاشة.',
@@ -177,7 +177,7 @@ export const portfolioData = {
       tagline: 'هندسة واجهات أمامية وتصميم تجارب رقمية بمعايير عالمية.',
       quickLinks: 'روابط سريعة',
       socialsTitle: 'تواصل عبر المنصات',
-      rights: 'جميع الحقوق محفوظة © 2026 جعفر غدير ادريس',
+      rights: 'جميع الحقوق محفوظة © 2026 حسن إدريس',
       backToTop: 'العودة للأعلى',
     },
   },
@@ -197,7 +197,7 @@ export const portfolioData = {
     hero: {
       badge: 'Available for select global commissions',
       greeting: "Hello, I'm",
-      name: 'Jaafar Ghadeer Idris',
+      name: 'Hasan Edres',
       title: 'Frontend Engineer & UI/UX Designer',
       subtitle:
         'I design and engineer precision digital products that unite architectural luxury, blazing performance, and resilient interfaces for ambitious brands.',
@@ -213,7 +213,7 @@ export const portfolioData = {
     about: {
       eyebrow: 'About & Capabilities',
       title: 'Turning ambitious visions into unforgettable interfaces',
-      lead: "I'm Jaafar Ghadeer Idris, a frontend engineer and UI/UX designer partnering with founders and teams to build digital platforms defined by clarity, elegance, and speed.",
+      lead: "I'm Hasan Edres, a frontend engineer and UI/UX designer partnering with founders and teams to build digital platforms defined by clarity, elegance, and speed.",
       bioCard: {
         title: 'Design & Engineering Philosophy',
         body: 'Beyond aesthetics, I architect scalable design systems, intentional motion choreography, and responsive experiences that give your brand effortless authority on every screen.',
@@ -359,7 +359,7 @@ export const portfolioData = {
       tagline: 'Frontend engineering and digital product design built to international standards.',
       quickLinks: 'Navigation',
       socialsTitle: 'Connect',
-      rights: 'All rights reserved © 2026 Jaafar Ghadeer Idris',
+      rights: 'All rights reserved © 2026 Hasan Edres',
       backToTop: 'Back to top',
     },
   },
@@ -372,7 +372,7 @@ export const portfolioData = {
     linkedin: '',
   },
   contactInfo: {
-    email: 'contact@jaafaridris.com',
+    email: 'contact@hasanedres.com',
     phone: '+964 000 000 0000',
   },
   // Duplicate this template object to add more real projects later

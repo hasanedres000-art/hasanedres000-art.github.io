@@ -2,11 +2,11 @@
 // skills, and projects in portfolioData.js. Keep colors as valid CSS color values.
 export const portfolioConfig = {
   brand: {
-    initials: 'JI',
-    portrait: '/jaafar-portrait.jpg',
+    initials: 'HE',
+    portrait: '/hasan-portrait.jpeg',
     portraitAlt: {
-      ar: 'جعفر غدير إدريس، مطور واجهات ومصمم تجارب مستخدم',
-      en: 'Jaafar Ghadeer Idris, frontend engineer and UI/UX designer',
+      ar: 'حسن إدريس، مطور واجهات ومصمم تجارب مستخدم',
+      en: 'Hasan Edres, frontend engineer and UI/UX designer',
     },
   },
   themes: {

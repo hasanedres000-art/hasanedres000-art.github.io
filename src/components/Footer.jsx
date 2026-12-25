@@ -88,7 +88,7 @@ export const Footer = ({ content, lang, onNavigate }) => {
               </span>
               <div>
                 <p className="text-lg font-bold text-[var(--text-primary)] leading-tight">
-                  {isRtl ? 'جعفر غدير ادريس' : 'Jaafar Ghadeer Idris'}
+                  {isRtl ? 'حسن إدريس' : 'Hasan Edres'}
                 </p>
                 <p className="text-xs text-[var(--text-muted)]">
                   {content.meta.location}
