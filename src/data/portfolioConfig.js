@@ -4,6 +4,7 @@ export const portfolioConfig = {
   brand: {
     initials: 'HE',
     portrait: '/hasan-portrait.jpg',
+    portraitWebp: '/hasan-portrait.webp',
     portraitAlt: {
       ar: 'حسن إدريس، مطور واجهات ومصمم تجارب مستخدم',
       en: 'Hasan Edres, frontend engineer and UI/UX designer',

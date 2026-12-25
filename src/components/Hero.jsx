@@ -179,15 +179,21 @@ export const Hero = ({ content, lang, onNavigate }) => {
                 className="pointer-events-none absolute -bottom-2 -end-2 w-full h-full rounded-[2rem] border border-gold-base/22"
               />
               <div className="relative overflow-hidden rounded-[2rem] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-2 shadow-[0_24px_70px_-42px_rgba(0,0,0,.72)]">
-                <img
-                  src={portfolioConfig.brand.portrait}
-                  alt={portfolioConfig.brand.portraitAlt[lang]}
-                  width="1400"
-                  height="1867"
-                  fetchPriority="high"
-                  decoding="async"
-                  className="block w-full aspect-[4/5] rounded-[1.5rem] object-cover object-center"
-                />
+                <picture>
+                  <source
+                    srcSet={portfolioConfig.brand.portraitWebp}
+                    type="image/webp"
+                  />
+                  <img
+                    src={portfolioConfig.brand.portrait}
+                    alt={portfolioConfig.brand.portraitAlt[lang]}
+                    width="1500"
+                    height="2000"
+                    fetchPriority="high"
+                    decoding="async"
+                    className="block w-full aspect-[4/5] rounded-[1.5rem] object-cover object-center"
+                  />
+                </picture>
                 <div aria-hidden="true" className="pointer-events-none absolute inset-2 rounded-[1.5rem] bg-gradient-to-t from-[#070910]/18 via-transparent to-white/5" />
               </div>
             </div>
